@@ -2,14 +2,15 @@
 
 # Privacy Policy
 
-Last updated: October 26, 2026
+Last updated: December 13, 2026
 
 Sub Keeper ("we", "the app") respects your privacy. This policy explains what information the app processes and how.
 
 ## Summary
 
 - Subscription data you enter is stored **locally on your device**
-- We do **not** require an account
+- A screenshot is read on your phone. If you choose a smarter read, that one image is sent to our server and Google and is not stored
+- An account is **optional**. If you sign in with Google or Apple, a copy of your list is stored in Firebase so another phone can use it
 - With your permission, we use **approximate location to detect your country** for regional price suggestions
 - Optional feedback you send is delivered via **Telegram Bot API**
 - Optional tips and Premium purchases are processed by **Google Play** or the **App Store**
@@ -27,7 +28,19 @@ When you use the app, you may enter:
 - App settings (theme, language, pricing region, default currency, notification preferences, onboarding status)
 - Optional feedback text
 
-Subscription and settings data are stored on your device using local storage (Hive). We do not upload your subscription list to our own servers.
+Subscription and settings data are stored on your device using local storage (Hive). Your subscription list is sent to Firebase only if you sign in, as described below.
+
+## Optional account
+
+You can use the app with no account. The list then stays on this phone, and you can still export and import a file from Settings.
+
+If you sign in with Google or Apple, in Settings → Account & Data, we store a copy in Firebase (Google), in the Netherlands. The copy includes the email address of that Google or Apple account, your subscriptions (names, amounts, currencies, dates, and the other fields you saved), your pricing country, and your reminder choices: the main switch, quiet hours, the weekly summary, the reminder time, and each subscription’s own reminder. Theme and language stay on each phone and are not part of the copy. Premium and slots earned from ads stay on the phone. Signing in does not unlock Premium and does not move a purchase to another phone.
+
+Signing out leaves the list on the phone. The cloud copy stays until you delete it.
+
+To delete the cloud copy, open Settings → Account & Data → Delete cloud copy. That removes the list from the account and deletes the sign-in. The list on this phone stays unless you also choose “Also erase this phone”. Uninstalling the app does not delete the cloud copy. You can also email support@subkeeper.app and ask us to delete it.
+
+We do not sell this copy or use it for ads.
 
 ## Location data
 
@@ -50,7 +63,9 @@ These catalog and rate requests do not include your full subscription list. Stan
 
 ## Screenshot of a charge
 
-If you choose a screenshot, or share one into the app, the app reads its text **on this phone** to suggest a service, amount, and date. The image is not uploaded and is not kept after reading. A shared link is handled separately and is not read as a screenshot.
+If you choose a screenshot, or share one into the app, the app first reads its text **on this phone** to suggest a service, amount, and date. That reading does not upload the image, and the image is not kept after reading.
+
+If the phone cannot match the charge, or finds the service but not the charge date, you can choose a smarter read. That sends **this one image** to our server, which passes it to Google (Gemini) to read the service name, amount, currency, and date. We do not store the image. Google processes it only to return those details and does not receive your subscription list. You can cancel and add the subscription yourself instead. One smarter read is free; further smarter reads are part of Premium. A shared link is handled separately and is not read as a screenshot.
 
 ## A PDF or CSV you choose
 
@@ -86,7 +101,7 @@ Rewarded ads do **not** unlock Premium or custom-subscription features beyond th
 
 ## Crash reporting
 
-We use **Firebase Crashlytics** (Google) to collect crash and stability reports so we can fix bugs. Reports may include device model, OS version, app version, stack traces, and similar technical diagnostics. They do **not** include your full subscription list, feedback message content, or the text of a PDF or CSV you chose.
+We use **Firebase Crashlytics** (Google) to collect crash and stability reports so we can fix bugs. Reports may include device model, OS version, app version, stack traces, and similar technical diagnostics. They do **not** include your full subscription list, feedback message content, a screenshot you chose, or the text of a PDF or CSV you chose.
 
 Crash collection is intended for release and profile builds; development (debug) builds typically do not send reports. Google’s processing of Crashlytics data is subject to Google’s privacy terms for Firebase.
 
@@ -94,7 +109,7 @@ We do **not** currently use Google Analytics or other third-party marketing anal
 
 ## Data retention and deletion
 
-Local data remains on your device until you delete it in the app or uninstall the application. Uninstalling removes locally stored data.
+Local data remains on your device until you delete it in the app or uninstall the application. Uninstalling removes locally stored data. If you signed in, the cloud copy remains until you delete it in the app or ask us by email. Uninstalling removes only the data on that phone.
 
 For feedback already sent via Telegram, contact us at the email below to request deletion where feasible. Crash reports retained by Firebase follow Google’s retention practices for Crashlytics.
 
@@ -112,20 +127,21 @@ Questions about privacy: support@subkeeper.app
 
 ## Your rights
 
-Depending on your location (including the EU/EEA and Ukraine), you may have rights to access, correct, or delete personal data we process. Because most data is stored locally, you can delete it by removing subscriptions or uninstalling the app. Contact us for other requests (including feedback deletion).
+Depending on your location (including the EU/EEA and Ukraine), you may have rights to access, correct, or delete personal data we process. Because most data is stored locally, you can delete it by removing subscriptions or uninstalling the app. If you signed in, you can delete the cloud copy in Settings → Account & Data, or email us. Contact us for other requests (including feedback deletion).
 
 <!-- locale:uk -->
 
 # Політика конфіденційності
 
-Останнє оновлення: 26 жовтня 2026
+Останнє оновлення: 13 грудня 2026
 
 Sub Keeper («ми», «застосунок») поважає вашу конфіденційність. Ця політика пояснює, яку інформацію обробляє застосунок і як.
 
 ## Коротко
 
 - Дані про підписки зберігаються **локально на пристрої**
-- **Обліковий запис не потрібен**
+- Скриншот читається на телефоні. Якщо ви обираєте розумніше читання, це одне зображення надсилається на наш сервер і в Google і не зберігається
+- **Обліковий запис не обов’язковий**. Якщо ви входите через Google або Apple, копія списку зберігається у Firebase, щоб нею міг скористатися інший телефон
 - З вашого дозволу використовується **приблизна геолокація для визначення країни** та підказок цін
 - Необов’язковий feedback надсилається через **Telegram Bot API**
 - Чайові та покупки Premium обробляють **Google Play** або **App Store**
@@ -143,7 +159,19 @@ Sub Keeper («ми», «застосунок») поважає вашу конф
 - Налаштування (тема, мова, регіон цін, валюта за замовчуванням, сповіщення, онбординг)
 - Текст зворотного зв’язку
 
-Підписки та налаштування зберігаються на пристрої (Hive). Список підписок ми не завантажуємо на власні сервери.
+Підписки та налаштування зберігаються на пристрої (Hive). Список підписок надсилається у Firebase лише якщо ви входите в обліковий запис, як описано нижче.
+
+## Необов’язковий обліковий запис
+
+Застосунком можна користуватися без облікового запису. Тоді список лишається на цьому телефоні, а файл як і раніше можна експортувати й імпортувати в Налаштуваннях.
+
+Якщо ви входите через Google або Apple, у Налаштуваннях → Обліковий запис і дані, ми зберігаємо копію у Firebase (Google), у Нідерландах. До копії входять адреса електронної пошти цього облікового запису Google або Apple, ваші підписки (назви, суми, валюти, дати та інші збережені поля), країна цін і вибір нагадувань: загальний перемикач, тихі години, тижневий підсумок, час нагадування і власне нагадування кожної підписки. Тема і мова лишаються на кожному телефоні і до копії не входять. Premium і слоти за рекламу лишаються на телефоні. Вхід не відкриває Premium і не переносить покупку на інший телефон.
+
+Вихід залишає список на телефоні. Хмарна копія лишається, доки ви її не видалите.
+
+Щоб видалити хмарну копію, відкрийте Налаштування → Обліковий запис і дані → Видалити хмарну копію. Список зникне з облікового запису, і вхід буде видалено. Список на цьому телефоні лишиться, якщо ви окремо не оберете «Також стерти на цьому телефоні». Видалення застосунку хмарну копію не стирає. Можна також написати на support@subkeeper.app і попросити нас видалити її.
+
+Ми не продаємо цю копію і не використовуємо її для реклами.
 
 ## Дані про місцезнаходження
 
@@ -164,7 +192,9 @@ Sub Keeper («ми», «застосунок») поважає вашу конф
 
 ## Скриншот списання
 
-Якщо ви обираєте скриншот або надсилаєте його через «Поділитися», застосунок читає текст **на цьому телефоні**, щоб підставити сервіс, суму і дату. Зображення нікуди не надсилається і не зберігається після читання. Посилання з «Поділитися» обробляється окремо і не читається як скриншот.
+Якщо ви обираєте скриншот або надсилаєте його через «Поділитися», застосунок спершу читає текст **на цьому телефоні**, щоб підставити сервіс, суму і дату. Це читання нікуди не надсилає зображення, і після нього зображення не зберігається.
+
+Якщо телефон не впізнав списання або знайшов сервіс, але не дату, ви можете обрати розумніше читання. Тоді **це одне зображення** надсилається на наш сервер, а звідти в Google (Gemini), щоб прочитати назву сервісу, суму, валюту і дату. Ми не зберігаємо зображення. Google обробляє його лише щоб повернути ці дані і не отримує список ваших підписок. Можна скасувати і додати підписку самому. Одне розумніше читання безкоштовне; подальші входять у Premium. Посилання з «Поділитися» обробляється окремо і не читається як скриншот.
 
 ## PDF або CSV, який ви обираєте
 
@@ -200,7 +230,7 @@ Sub Keeper («ми», «застосунок») поважає вашу конф
 
 ## Звіти про збої
 
-Ми використовуємо **Firebase Crashlytics** (Google) для звітів про збої: модель пристрою, версія ОС і застосунку, stack trace та подібна технічна діагностика. **Повний список підписок**, текст feedback і текст PDF або CSV, який ви обрали, туди не потрапляють.
+Ми використовуємо **Firebase Crashlytics** (Google) для звітів про збої: модель пристрою, версія ОС і застосунку, stack trace та подібна технічна діагностика. **Повний список підписок**, текст feedback, скриншот, який ви обрали, і текст PDF або CSV, який ви обрали, туди не потрапляють.
 
 Збір зазвичай увімкнено в release / profile; у debug-збірках звіти зазвичай не надсилаються. Обробка Google — за умовами Firebase.
 
@@ -208,7 +238,7 @@ Sub Keeper («ми», «застосунок») поважає вашу конф
 
 ## Зберігання та видалення
 
-Локальні дані можна видалити в застосунку або деінсталяцією. Щодо вже надісланого feedback — напишіть на email нижче. Звіти Crashlytics зберігаються за практиками Google.
+Локальні дані можна видалити в застосунку або деінсталяцією. Якщо ви входили, хмарна копія зберігається, доки ви не видалите її в застосунку або не попросите нас електронною поштою. Видалення застосунку стирає лише дані на цьому телефоні. Щодо вже надісланого feedback — напишіть на email нижче. Звіти Crashlytics зберігаються за практиками Google.
 
 ## Діти
 
@@ -224,20 +254,21 @@ support@subkeeper.app
 
 ## Ваші права
 
-Залежно від місця проживання (зокрема ЄС/ЄЕЗ та Україна) ви можете мати права на доступ, виправлення чи видалення даних. Більшість даних локальні — їх можна видалити в застосунку. Інші запити — на email вище.
+Залежно від місця проживання (зокрема ЄС/ЄЕЗ та Україна) ви можете мати права на доступ, виправлення чи видалення даних. Більшість даних локальні — їх можна видалити в застосунку. Якщо ви входили, хмарну копію можна видалити в Налаштуваннях → Обліковий запис і дані або написавши нам. Інші запити — на email вище.
 
 <!-- locale:ru -->
 
 # Политика конфиденциальности
 
-Последнее обновление: 26 октября 2026
+Последнее обновление: 13 декабря 2026
 
 Sub Keeper («мы», «приложение») уважает вашу конфиденциальность. Эта политика объясняет, какую информацию обрабатывает приложение и как.
 
 ## Кратко
 
 - Данные о подписках хранятся **локально на устройстве**
-- **Учётная запись не требуется**
+- Скриншот читается на телефоне. Если вы выбираете более умное чтение, это одно изображение отправляется на наш сервер и в Google и не хранится
+- **Учётная запись не обязательна**. Если вы входите через Google или Apple, копия списка хранится в Firebase, чтобы ею мог воспользоваться другой телефон
 - С вашего разрешения используется **приблизительная геолокация для определения страны** и подсказок цен
 - Необязательный feedback отправляется через **Telegram Bot API**
 - Чаевые и покупки Premium обрабатывают **Google Play** или **App Store**
@@ -255,7 +286,19 @@ Sub Keeper («мы», «приложение») уважает вашу конф
 - Настройки (тема, язык, регион цен, валюта по умолчанию, уведомления, онбординг)
 - Текст обратной связи
 
-Подписки и настройки хранятся на устройстве (Hive). Список подписок мы не загружаем на собственные серверы.
+Подписки и настройки хранятся на устройстве (Hive). Список подписок отправляется в Firebase только если вы вошли, как описано ниже.
+
+## Необязательная учётная запись
+
+Учётная запись не обязательна. Без неё список остаётся на этом телефоне, файл по-прежнему можно экспортировать и импортировать в Настройках.
+
+Если вы входите через Google или Apple, в Настройках → Учётная запись и данные, мы храним копию в Firebase (Google), в Нидерландах. В копию входят адрес электронной почты этого аккаунта Google или Apple, ваши подписки (названия, суммы, валюты, даты и остальные сохранённые поля), страна цен и выбор напоминаний: общий переключатель, тихие часы, сводка на неделю, время напоминания и собственное напоминание каждой подписки. Тема и язык остаются на каждом телефоне и в копию не входят. Premium и слоты за рекламу остаются на телефоне. Вход не открывает Premium и не переносит покупку на другой телефон.
+
+Выход оставляет список на телефоне. Облачная копия остаётся, пока вы её не удалите.
+
+Чтобы удалить облачную копию, откройте Настройки → Учётная запись и данные → Удалить облачную копию. Список исчезнет из учётной записи, и вход будет удалён. Список на этом телефоне останется, если вы отдельно не выберете «Также стереть на этом телефоне». Удаление приложения облачную копию не стирает. Можно также написать на support@subkeeper.app и попросить нас удалить её.
+
+Мы не продаём эту копию и не используем её для рекламы.
 
 ## Данные о местоположении
 
@@ -276,7 +319,9 @@ Sub Keeper («мы», «приложение») уважает вашу конф
 
 ## Скриншот списания
 
-Если вы выбираете скриншот или отправляете его через «Поделиться», приложение читает текст **на этом телефоне**, чтобы подставить сервис, сумму и дату. Изображение никуда не отправляется и не хранится после чтения. Ссылка из «Поделиться» обрабатывается отдельно и не читается как скриншот.
+Если вы выбираете скриншот или отправляете его через «Поделиться», приложение сначала читает текст **на этом телефоне**, чтобы подставить сервис, сумму и дату. Это чтение никуда не отправляет изображение, и после него изображение не хранится.
+
+Если телефон не узнал списание или нашёл сервис, но не дату, вы можете выбрать более умное чтение. Тогда **это одно изображение** отправляется на наш сервер, а оттуда в Google (Gemini), чтобы прочитать название сервиса, сумму, валюту и дату. Мы не храним изображение. Google обрабатывает его только чтобы вернуть эти данные и не получает список ваших подписок. Можно отменить и добавить подписку самому. Одно более умное чтение бесплатно; следующие входят в Premium. Ссылка из «Поделиться» обрабатывается отдельно и не читается как скриншот.
 
 ## PDF или CSV, который вы выбираете
 
@@ -312,7 +357,7 @@ Sub Keeper («мы», «приложение») уважает вашу конф
 
 ## Отчёты о сбоях
 
-Мы используем **Firebase Crashlytics** (Google) для отчётов о сбоях: модель устройства, версия ОС и приложения, stack trace и похожая техническая диагностика. **Полный список подписок**, текст feedback и текст PDF или CSV, который вы выбрали, туда не попадают.
+Мы используем **Firebase Crashlytics** (Google) для отчётов о сбоях: модель устройства, версия ОС и приложения, stack trace и похожая техническая диагностика. **Полный список подписок**, текст feedback, скриншот, который вы выбрали, и текст PDF или CSV, который вы выбрали, туда не попадают.
 
 Сбор обычно включён в release / profile; в debug-сборках отчёты обычно не отправляются. Обработка Google — по условиям Firebase.
 
@@ -320,7 +365,7 @@ Sub Keeper («мы», «приложение») уважает вашу конф
 
 ## Хранение и удаление
 
-Локальные данные можно удалить в приложении или деинсталляцией. По уже отправленному feedback — напишите на email ниже. Отчёты Crashlytics хранятся по практикам Google.
+Локальные данные можно удалить в приложении или деинсталляцией. Если вы входили, облачная копия хранится, пока вы не удалите её в приложении или не попросите нас по электронной почте. Удаление приложения стирает только данные на этом телефоне. По уже отправленному feedback — напишите на email ниже. Отчёты Crashlytics хранятся по практикам Google.
 
 ## Дети
 
@@ -336,4 +381,4 @@ support@subkeeper.app
 
 ## Ваши права
 
-В зависимости от места проживания (включая ЕС/ЕЭЗ и Украину) вы можете иметь права на доступ, исправление или удаление данных. Большинство данных локальные — их можно удалить в приложении. Другие запросы — на email выше.
+В зависимости от места проживания (включая ЕС/ЕЭЗ и Украину) вы можете иметь права на доступ, исправление или удаление данных. Большинство данных локальные — их можно удалить в приложении. Если вы входили, облачную копию можно удалить в Настройках → Учётная запись и данные или написав нам. Другие запросы — на email выше.

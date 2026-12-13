@@ -6,6 +6,18 @@ Last updated: December 13, 2026
 
 Sub Keeper ("we", "the app") respects your privacy. This policy explains what information the app processes and how.
 
+## Delete your account
+
+Sub Keeper is the name of the app on Google Play. If you signed in with Google or Apple, you can delete that sign-in and the data stored with it.
+
+1. Open Sub Keeper.
+2. Go to Settings → Account & Data.
+3. Tap Delete cloud copy and confirm.
+
+This deletes the sign-in and the cloud copy: the email address from that Google or Apple account, your subscriptions (names, amounts, currencies, and dates), your pricing country, and your reminder choices. The list on this phone stays unless you also choose Also erase this phone. Theme, language, and a Premium purchase stay on the phone. Premium is not cancelled. Uninstalling the app does not delete the cloud copy.
+
+We keep the cloud copy until you delete it in the app or email support@subkeeper.app and ask us to delete it. After you do, we do not keep it.
+
 ## Summary
 
 - Subscription data you enter is stored **locally on your device**
@@ -137,6 +149,18 @@ Depending on your location (including the EU/EEA and Ukraine), you may have righ
 
 Sub Keeper («ми», «застосунок») поважає вашу конфіденційність. Ця політика пояснює, яку інформацію обробляє застосунок і як.
 
+## Видалення облікового запису
+
+Sub Keeper — назва застосунку в Google Play. Якщо ви входили через Google або Apple, цей вхід і дані, які зберігаються разом із ним, можна видалити.
+
+1. Відкрийте Sub Keeper.
+2. Перейдіть у Налаштування → Обліковий запис і дані.
+3. Натисніть Видалити хмарну копію і підтвердьте.
+
+Це видаляє вхід і хмарну копію: адресу електронної пошти цього облікового запису Google або Apple, ваші підписки (назви, суми, валюти і дати), країну цін і вибір нагадувань. Список на цьому телефоні лишається, якщо ви окремо не оберете «Також стерти на цьому телефоні». Тема, мова і покупка Premium лишаються на телефоні. Premium не скасовується. Видалення застосунку хмарну копію не стирає.
+
+Хмарну копію ми зберігаємо, доки ви не видалите її в застосунку або не напишете на support@subkeeper.app і не попросите видалити її. Після цього ми її не зберігаємо.
+
 ## Коротко
 
 - Дані про підписки зберігаються **локально на пристрої**
@@ -263,6 +287,18 @@ support@subkeeper.app
 Последнее обновление: 13 декабря 2026
 
 Sub Keeper («мы», «приложение») уважает вашу конфиденциальность. Эта политика объясняет, какую информацию обрабатывает приложение и как.
+
+## Удаление учётной записи
+
+Sub Keeper — название приложения в Google Play. Если вы входили через Google или Apple, этот вход и данные, которые хранятся вместе с ним, можно удалить.
+
+1. Откройте Sub Keeper.
+2. Перейдите в Настройки → Учётная запись и данные.
+3. Нажмите Удалить облачную копию и подтвердите.
+
+Это удаляет вход и облачную копию: адрес электронной почты этого аккаунта Google или Apple, ваши подписки (названия, суммы, валюты и даты), страну цен и выбор напоминаний. Список на этом телефоне остаётся, если вы отдельно не выберете «Также стереть на этом телефоне». Тема, язык и покупка Premium остаются на телефоне. Premium не отменяется. Удаление приложения облачную копию не стирает.
+
+Облачную копию мы храним, пока вы не удалите её в приложении или не напишете на support@subkeeper.app и не попросите удалить её. После этого мы её не храним.
 
 ## Кратко
 
